@@ -30,6 +30,38 @@ gunluk_seri = [
     ("Depremden Sonra Binaya Girme", "Binanın çökme ihtimali hala \ndevam ediyor"),
     ("Bana Bir Şey Olmaz Deme", "Hazırlık hayat kurtarır.")
 ]
+deprem_oncesi_seri = [
+    ("Deprem Çantası Hazırla", "Su, gıda, fener ve ilk yardım \n mutlaka olsun."),
+    ("Aile Afet Planı Oluştur", "Herkes ne yapacağını önceden \n bilsin."),
+    ("Toplanma Alanını Öğren", "En yakın alanı önceden\n belirle."),
+    ("Ağır Eşyaları Sabitle", "Dolap ve raflar devrilmesin."),
+    ("Yatak Üzerine Raf Koyma", "Uyurken ciddi risk oluşturur."),
+    ("Gaz Vanasının Yerini Öğren", "Acil durumda hızlıca \nkapatabilmelisin."),
+    ("Elektrik ve Su Vanalarını Tanı", "Kapatmayı bilmek hayati\n önem taşır."),
+    ("Ev İçinde Güvenli \n Noktaları Belirle", "Masa ve sağlam mobilya \nyanları güvenlidir."),
+    ("Acil Telefon Numaralarını Kaydet", "İnternetsiz de ulaşabilmelisin."),
+    ("Ayakkabıyı Yatağın Yanında Tut", "Cam ve molozdan korur."),
+    ("Çocuklara Depremi Anlat", "Korkutmadan, öğretici şekilde anlat."),
+    ("Evcil Hayvanlar İçin Plan Yap", "Taşıma çantası hazır olsun."),
+    ("Binanın Deprem Dayanımını Sorgula", "Güvenli bina hayat kurtarır."),
+    ("Sigorta (DASK) Yaptır", "Maddi kayıpları azaltır."),
+    ("Acil Çıkış Yollarını \n Açık Tut", "Koridor ve kapılar boş olsun."),
+    ("Cam ve Ayna Üzerine \n Film Çektir", "Kırılma riskini azaltır."),
+    ("Yangın Söndürücü Bulundur", "Kolay ulaşılabilir yerde olsun."),
+    ("Düzenli Tatbikat Yap", "Bilgi pratiğe dönüşür."),
+    ("Önemli Belgeleri Yedekle", "Dijital ve fiziksel\n kopya hazırla."),
+    ("Telefon Güç Bankası Edin", "Elektrik kesintisine karşı \nhazırlıklı ol."),
+    ("AFAD Uygulamasını Yükle", "Resmi bilgilere hızlı ulaş."),
+    ("Acil Durum Çantasını Kolay \nUlaşılır Yerde Tut", "Zaman kaybetmeden alabilmelisin."),
+    ("Komşularla İletişim Planı Kur", "Dayanışma hayat kurtarır."),
+    ("Deprem Bilgilerini Güvenilir \nKaynaktan Öğren", "Resmi kaynakları takip et."),
+    ("Evdeki Kimyasalları Güvenli Sakla", "Sızıntı ve yangın riskini azalt."),
+    ("Merdiven ve Çıkışları Kontrol Et", "Engel bulunmamalı."),
+    ("Evin Riskli Alanlarını Belirle", "Cam, raf ve ağır eşyalar."),
+    ("Acil Durum Çantasını Güncelle", "Son kullanma tarihlerini\n kontrol et."),
+    ("Deprem Sonrası Planını\n Şimdiden Konuş", "Herkes ne yapacağını bilsin."),
+    ("Hazırlığı Erteleme", "Deprem değil, hazırlıksızlık \nöldürür.")
+]
 
 def gunluk_deprem_reels_olustur_ve_paylas():
     
