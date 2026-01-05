@@ -1,0 +1,84 @@
+gunluk_seri = [
+    ("Balkona Çıkma", "Deprem anında balkonlar ilk çöken yerlerdir."),
+    ("Merdivenlere Koşma", "Merdivenler sarsıntıda en riskli alanlardır."),
+    ("Asansör Kullanma", "Elektrik kesilir, içeride mahsur kalırsın."),
+    ("Cam Kenarında Durma", "Camlar patlar, ağır yaralanmaya neden olur."),
+    ("Panikle Dışarı Fırlama", "Üzerine cisim düşme riski çok yüksektir."),
+    ("Kapı Altında Bekleme", "Modern binalarda güvenli değildir."),
+    ("Koşarak Kaçmaya Çalışma", "Düşme ve ezilme riski artar."),
+    ("Telefonla Konuşmaya Çalışma", "Hatlar kilitlenir, acil durumlar ulaşamaz."),
+    ("Eşyaları Kurtarmaya Çalışma", "Hayat, eşyalardan değerlidir."),
+    ("Pencereden Atlamayı Düşünme", "En ölümcül hatalardan biridir."),
+    ("Sarsıntı Bitmeden Dışarı Çıkma", "Artçı sarsıntılar devam edebilir."),
+    ("Gaz Vanasını Kontrol Etmeden Ateş Yakma", "Yangın riski oluşur."),
+    ("Elektrik Düğmelerine Dokunma", "Kıvılcım yangına neden olabilir."),
+    ("Toplanma Alanı Dışına Gitme", "Acil yardım seni bulamaz."),
+    ("Hasarlı Binaya Geri Girme", "Çökme riski devam eder."),
+    ("Resmi Açıklamaları Beklemeden Hareket Etme", "Yanlış bilgi tehlikelidir."),
+    ("Artçıları Hafife Alma", "Ana depremden daha yıkıcı olabilir."),
+    ("Araçla Kaçmaya Çalışma", "Yollar kilitlenir, tehlike artar."),
+    ("Çocukları Kontrolsüz Bırakma", "Panik kazaya yol açar."),
+    ("Yardım Çığlıklarını Görmezden Gelme", "Binaya girmeden yardım iste."),
+    ("AFAD Talimatlarını Görmezden Gelme", "Hayat kurtaran bilgiler verir."),
+    ("Toplanma Alanında Ateş Yakma", "Yangın ve panik oluşturur."),
+    ("Su Kaynaklarını Kontrolsüz Kullanma", "Temiz su sınırlıdır."),
+    ("İnternetteki Her Bilgiye İnanma", "Resmi kaynakları takip et."),
+    ("Deprem Çantasını Uzakta Tutma", "Her an ulaşılabilir olmalı."),
+    ("Ayakkabısız Dolaşma", "Cam ve moloz yaralanmaya neden olur."),
+    ("Kalabalıkta Panik Yaratma", "Soğukkanlılık hayat kurtarır."),
+    ("Acil Hatları Gereksiz Arama", "Gerçek ihtiyaç sahipleri ulaşamaz."),
+    ("Depremden Sonra Binaya Girme", "Binanın çökme ihtimali hala devam ediyor"),
+    ("Bana Bir Şey Olmaz Deme", "Hazırlık hayat kurtarır.")
+]
+
+def gunluk_deprem_reels_olustur_ve_paylas():
+    
+    gun_index = (datetime.now().day - 1) % len(gunluk_seri)
+    baslik, aciklama = gunluk_seri[gun_index]
+
+    sayac = f"{gun_index + 1}/30"
+
+    # -----------------------------
+    # 9:16 GÖRSEL
+    # -----------------------------
+    img = Image.new("RGB", (1080, 1920), (15, 15, 15))
+    draw = ImageDraw.Draw(img)
+
+    font_title = ImageFont.truetype(FONT_PATH, 70)
+    font_list  = ImageFont.truetype(FONT_PATH, 80)
+    font_small = ImageFont.truetype(FONT_PATH, 60)
+
+    yellow = (255, 200, 0)
+
+    title_text = (
+        f"{baslik}"
+    )
+
+    draw.multiline_text(
+        (540, 300),
+        title_text,
+        fill=yellow,
+        font=font_title,
+        anchor="mm",
+        align="center"
+    )
+
+    y = 800
+    
+    draw.text(
+        (540, y),
+        f"{aciklama}",
+        fill=yellow,
+        font=font_list,
+        anchor="mm"
+        )
+
+    draw.text(
+        (540, 1700),
+        f"{sayac}",
+        fill=(180, 180, 180),
+        font=font_small,
+        anchor="mm"
+    )
+
+    img.save(IMAGE_PATH)
